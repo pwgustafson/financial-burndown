@@ -1,0 +1,42 @@
+{
+  "starting_balance": 45000,
+  "target_ending_balance": 10000,
+  "horizon_months": 12,
+  "min_balance": 0,
+  "salary": {
+    "monthly_net": 9500
+  },
+  "rental": {
+    "monthly_net": 1800
+  },
+  "rsu_vests": [
+    {
+      "vest_date": "2026-08-15",
+      "shares": 120,
+      "assumed_price": 180,
+      "withholding_rate": 0.4,
+      "label": "RSU vest Aug 2026"
+    },
+    {
+      "vest_date": "2027-02-15",
+      "shares": 120,
+      "assumed_price": 180,
+      "withholding_rate": 0.4,
+      "label": "RSU vest Feb 2027"
+    }
+  ],
+  "fixed_expenses": [
+    { "label": "Mortgage", "amount": 4200 },
+    { "label": "Car payment", "amount": 650 },
+    { "label": "Auto insurance", "amount": 220 },
+    { "label": "Utilities", "amount": 380 },
+    { "label": "Internet/phone", "amount": 180 },
+    { "label": "Streaming/subs", "amount": 90 }
+  ],
+  "one_time_expenses": [
+    { "date": "2026-08-01", "amount": 12500, "label": "Fall tuition" },
+    { "date": "2027-01-15", "amount": 12500, "label": "Spring tuition" },
+    { "date": "2026-11-01", "amount": 4200, "label": "Property tax" }
+  ],
+  "one_time_income": []
+}

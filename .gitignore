@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Node
+node_modules/
+*.log
+npm-debug.log*
+
+# Build output
+dist/
+dist-ssr/
+
+# Real financial inputs — never commit
+**/inputs.json
